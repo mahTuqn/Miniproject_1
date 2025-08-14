@@ -1,0 +1,16 @@
+/* neu chung ta muon chia thanh 5 cot trong bootrap thi css cho chinh cai col cua no*/
+.col-xl-20{
+    /* tat ca cac col tron bootrap deu duoc CSS nhu nay vi vay neu nhu ta custom lai thi phai dat nhu nay */
+    position: relative;
+    width: 100%;
+    padding-right: 15px;
+    padding-left: 15px;
+}
+@media (min-width:1200px) {
+        .col-xl-20{
+            /* custom lai voi giao dien 1200px dta theo % ban muon vidu: lay 5 phan thi la 20% */
+            -ms-flex: 0 0 20%;
+            flex:0 0 20%;
+            max-width: 20%;
+        }
+    }

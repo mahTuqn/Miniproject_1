@@ -1,0 +1,53 @@
+/* RESET CƠ BẢN */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+
+/* RESET THẺ HTML CƠ BẢN */
+html, body {
+  height: 100%;
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+  background-color: #fff;
+  color: #000;
+}
+
+/* RESET CHO ẢNH & MEDIA */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* RESET CHO FORM */
+input, button, textarea, select {
+  font: inherit;
+  outline: none;
+  border: none;
+  background: none;
+}
+
+/* RESET DANH SÁCH */
+ul, ol {
+  list-style: none;
+}
+
+/* RESET LINK */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* RESET BẢNG */
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+/* RESET THẺ TIÊU ĐỀ */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: normal;
+}

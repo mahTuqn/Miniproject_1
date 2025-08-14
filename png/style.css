@@ -1,0 +1,64 @@
+/* Câu 1 - Selectors */
+.color-red {
+  color: red;
+}
+
+#color-green {
+  color: green;
+}
+
+/* Câu 2 - Background */
+.bg-green {
+  width: 200px;
+  height: 100px;
+  background-color: green;
+}
+
+.bg-image {
+  width: 100%;
+  height: 200px;
+  background-image: url('https://picsum.photos/1000/300');
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+/* Câu 3 - Box Model */
+.box {
+  width: 100%;
+  height: 100px;
+  margin: 10px 0;
+  padding: 20px;
+  border: 5px dashed #ccc;
+  font-weight: bold;
+  font-size: 18px;
+  color: white;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.green-box {
+  background-color: green;
+}
+
+.red-box {
+  background-color: red;
+}
+
+/* Câu 4 - Fonts */
+.arial-font {
+  font-family: Arial, sans-serif;
+  font-size: 30px;
+  font-weight: bold;
+  color: white;
+  background-color: dodgerblue;
+  padding: 10px;
+  text-transform: uppercase;
+}
+
+/* Câu 5 - Icons */
+i {
+  font-size: 24px;
+  margin-right: 10px;
+  color: black;
+}
